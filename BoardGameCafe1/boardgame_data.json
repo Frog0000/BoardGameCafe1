@@ -1,0 +1,113 @@
+{
+  "shop_name": "Board Game Cafe",
+  "rate_per_hour": 40.0,
+  "games": [
+    {
+      "id": "BG001",
+      "name": "Catan",
+      "category": "Strategy",
+      "min_players": 3,
+      "max_players": 4,
+      "total_qty": 2,
+      "available_qty": 1
+    },
+    {
+      "id": "BG002",
+      "name": "Splendor",
+      "category": "Family",
+      "min_players": 2,
+      "max_players": 4,
+      "total_qty": 3,
+      "available_qty": 3
+    },
+    {
+      "id": "BG003",
+      "name": "Avalon",
+      "category": "Party",
+      "min_players": 5,
+      "max_players": 10,
+      "total_qty": 2,
+      "available_qty": 2
+    },
+    {
+      "id": "BG004",
+      "name": "Dixit",
+      "category": "Party",
+      "min_players": 3,
+      "max_players": 6,
+      "total_qty": 1,
+      "available_qty": 1
+    },
+    {
+      "id": "BG005",
+      "name": "Ticket to Ride",
+      "category": "Family",
+      "min_players": 2,
+      "max_players": 5,
+      "total_qty": 2,
+      "available_qty": 2
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "S001",
+      "table_no": "T01",
+      "customer": "นาย",
+      "players": 4,
+      "game_id": "BG001",
+      "game_name": "Catan",
+      "hours": 2.0,
+      "total_cost": 320.0,
+      "status": "เช็กบิลแล้ว",
+      "timestamp": "2026-11-26 22:06"
+    },
+    {
+      "session_id": "S002",
+      "table_no": "BG005",
+      "customer": "T01",
+      "players": 3,
+      "game_id": "BG005",
+      "game_name": "Ticket to Ride",
+      "hours": 3.0,
+      "total_cost": 360.0,
+      "status": "เช็กบิลแล้ว",
+      "timestamp": "2026-11-27 00:05"
+    },
+    {
+      "session_id": "S003",
+      "table_no": "DF",
+      "customer": "fd",
+      "players": 20,
+      "game_id": "BG001",
+      "game_name": "Catan",
+      "hours": 1.0,
+      "total_cost": 800.0,
+      "status": "เช็กบิลแล้ว",
+      "timestamp": "2026-11-27 00:06"
+    },
+    {
+      "session_id": "S004",
+      "table_no": "กหกห",
+      "customer": "ssds",
+      "players": 500,
+      "game_id": "BG001",
+      "game_name": "Catan",
+      "hours": 1.0,
+      "total_cost": 20000.0,
+      "status": "เช็กบิลแล้ว",
+      "timestamp": "2026-11-27 00:08"
+    },
+    {
+      "session_id": "S005",
+      "table_no": "นีรีรน",
+      "customer": "้ราี้รี",
+      "players": 1000,
+      "game_id": "BG001",
+      "game_name": "Catan",
+      "hours": 0.0,
+      "total_cost": 0.0,
+      "status": "กำลังเล่น",
+      "timestamp": "2026-11-27 01:46"
+    }
+  ]
+}

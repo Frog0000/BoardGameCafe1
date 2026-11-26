@@ -1,0 +1,89 @@
+{
+  "shop_name": "Board Game Cafe",
+  "rate_per_hour": 40.0,
+  "games": [
+    {
+      "id": "BG001",
+      "name": "Catan",
+      "category": "Strategy",
+      "min_players": 3,
+      "max_players": 4,
+      "total_qty": 2,
+      "available_qty": 2
+    },
+    {
+      "id": "BG002",
+      "name": "Splendor",
+      "category": "Family",
+      "min_players": 2,
+      "max_players": 4,
+      "total_qty": 3,
+      "available_qty": 3
+    },
+    {
+      "id": "BG003",
+      "name": "Avalon",
+      "category": "Party",
+      "min_players": 5,
+      "max_players": 10,
+      "total_qty": 2,
+      "available_qty": 2
+    },
+    {
+      "id": "BG004",
+      "name": "Dixit",
+      "category": "Party",
+      "min_players": 3,
+      "max_players": 6,
+      "total_qty": 1,
+      "available_qty": 0
+    },
+    {
+      "id": "BG005",
+      "name": "Ticket to Ride",
+      "category": "Family",
+      "min_players": 2,
+      "max_players": 5,
+      "total_qty": 2,
+      "available_qty": 2
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "S001",
+      "table_no": "T01",
+      "customer": "คุณบีม",
+      "players": 4,
+      "game_id": "BG001",
+      "game_name": "Catan",
+      "hours": 2.5,
+      "total_cost": 400.0,
+      "status": "เช็กบิลแล้ว",
+      "timestamp": "2026-11-26 14:00"
+    },
+    {
+      "session_id": "S002",
+      "table_no": "T02",
+      "customer": "คุณนัท",
+      "players": 4,
+      "game_id": "BG001",
+      "game_name": "Catan",
+      "hours": 2.0,
+      "total_cost": 320.0,
+      "status": "เช็กบิลแล้ว",
+      "timestamp": "2026-11-26 16:30"
+    },
+    {
+      "session_id": "S003",
+      "table_no": "T03",
+      "customer": "คุณพลอย",
+      "players": 5,
+      "game_id": "BG004",
+      "game_name": "Dixit",
+      "hours": 0.0,
+      "total_cost": 0.0,
+      "status": "กำลังเล่น",
+      "timestamp": "2026-11-26 19:00"
+    }
+  ]
+}
